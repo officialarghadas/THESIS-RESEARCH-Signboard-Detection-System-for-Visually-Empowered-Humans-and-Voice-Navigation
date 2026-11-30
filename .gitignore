@@ -27,6 +27,9 @@ wandb/
 # Archives
 *.zip
 
+# Temporarily exclude the project README
+/README.md
+
 # Editors and operating systems
 .vscode/
 .idea/
