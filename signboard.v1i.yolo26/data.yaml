@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['signboard']
+
+roboflow:
+  workspace: maishas-workspace
+  project: signboard-1sq4u
+  version: 1
+  license: Private
+  url: https://app.roboflow.com/maishas-workspace/signboard-1sq4u/1
